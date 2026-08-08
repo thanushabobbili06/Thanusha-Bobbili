@@ -1,0 +1,119 @@
+{
+  "submission": {
+    "participant_name": "Thanusha Bobbili",
+    "roll_number": "323136410011",
+    "location": "Visakhapatnam",
+    "theme": "Finance",
+    "problem_statement": "4. Finance: From Financial Information to Financial Resilience"
+  },
+  "app": {
+    "name": "Sakhi Finance AI",
+    "vision": "A GenAI finance app that helps women understand and manage the financial side of their personal life and small business using their own inputs.",
+    "positioning": "Financial decision-learning and resilience tool, not a guaranteed investment-advice engine."
+  },
+  "core_idea": {
+    "description": "The user provides business and personal financial inputs. The app turns those inputs into a clear money map, identifies financial gaps, explains concepts, compares possible actions and creates a practical monthly plan.",
+    "inputs": [
+      "Monthly sales/revenue",
+      "Product and raw-material costs",
+      "Packaging costs",
+      "Delivery/logistics costs",
+      "Marketing and operating expenses",
+      "Household expenses",
+      "Dependants",
+      "Existing savings",
+      "Loans/debt",
+      "Financial goals",
+      "Business growth plans"
+    ]
+  },
+  "target_users": [
+    "Woman running a small business",
+    "First-time salaried woman",
+    "Woman with irregular or informal income",
+    "Returning professional rebuilding financial independence",
+    "Single mother",
+    "Micro-entrepreneur",
+    "Caregiver planning for emergencies",
+    "Woman approaching retirement"
+  ],
+  "features": [
+    "Business and personal money mapping",
+    "Revenue versus actual profit explanation",
+    "Cash-flow analysis",
+    "Cost and margin awareness",
+    "Emergency-fund planning",
+    "Debt identification",
+    "Protection-gap identification",
+    "Financial education",
+    "What-if scenario comparison",
+    "Fraud and manipulation warning signs",
+    "Monthly financial action plan",
+    "Monthly review template"
+  ],
+  "genai_role": [
+    "Conversational financial discovery",
+    "Ask relevant follow-up questions",
+    "Convert user inputs into understandable summaries",
+    "Explain financial concepts in simple language",
+    "Explain business and personal financial trade-offs",
+    "Generate scenario comparisons",
+    "Create monthly action plans",
+    "Identify missing information"
+  ],
+  "scenario_engine": {
+    "examples": [
+      "What happens if product price changes?",
+      "What happens if packaging cost increases?",
+      "What happens if sales fall for three months?",
+      "Can the business afford to hire?",
+      "Can the user expand production?",
+      "How would debt repayment affect cash flow?",
+      "How much financial buffer is needed before expansion?"
+    ],
+    "principle": "Show assumptions and trade-offs instead of giving opaque recommendations."
+  },
+  "illustrative_use_case": {
+    "location": "Visakhapatnam",
+    "persona": "A woman who loses her husband and has a 5-year-old son.",
+    "business": "Small business selling ragi-based protein laddus.",
+    "story": "She focuses on product quality, processing, packaging and customer experience. In the proposed illustrative scenario, the business reaches nearly ₹10 crore turnover within one year.",
+    "app_support": [
+      "Separate revenue from actual profit.",
+      "Track ingredient, packaging, delivery and operating costs.",
+      "Understand working-capital and cash-flow pressure.",
+      "Plan an emergency reserve for the woman and her child.",
+      "Compare expansion, hiring, pricing and savings scenarios.",
+      "Identify debt and protection gaps.",
+      "Highlight possible fraud or manipulation.",
+      "Create a monthly financial review plan."
+    ],
+    "note": "The ₹10 crore turnover figure is treated as an illustrative scenario supplied by the participant and is not presented as a verified real-world claim."
+  },
+  "workflow": [
+    "User enters business and personal financial information",
+    "AI asks relevant follow-up questions",
+    "Inputs are structured into a money map",
+    "Financial logic checks cash flow, resilience, debt and protection gaps",
+    "GenAI explains the situation and possible scenarios",
+    "User compares alternatives",
+    "App generates a monthly action plan",
+    "User reviews and updates the plan each month"
+  ],
+  "responsible_ai": {
+    "privacy": "Collect only information required for the planning journey; never request passwords, OTPs or unnecessary credentials.",
+    "bias": "Support irregular and informal income instead of assuming a fixed salary.",
+    "accuracy": "Show assumptions, missing information and uncertainty.",
+    "security": "Detect warning signs such as urgency, guaranteed returns and requests for sensitive information.",
+    "advice_boundary": "Separate financial education from regulated or authoritative financial advice."
+  },
+  "demo_screens": [
+    "Welcome / choose financial situation",
+    "Business + Personal Money Map",
+    "Cash Flow and Profit View",
+    "Resilience and Risk Check",
+    "What-If Scenario Comparison",
+    "Fraud Warning Check",
+    "Monthly Financial Action Plan"
+  ]
+}
